@@ -36,7 +36,7 @@
     "fast-check": "4.10.3",
     "globals": "17.14.0",
     "hono": "4.13.19",
-    "jimp": "1.6.1",
+    "jimp": "2.2.0",
     "jose": "6.2.18",
     "polygon-clipping": "0.15.7",
     "postgres": "3.4.9",
